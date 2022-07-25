@@ -1,3 +1,5 @@
 공부한 내용들이나 생소한 문법들을 기록하고 정리하는 페이지   
+기준 1 : [스위프트 언어 가이드(한국어)](https://jusung.gitbook.io/the-swift-language-guide/language-guide/07-closures)   
+기준 2 : [스위프트 언어 가이드(영어)](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html)
 ### [22.07.25]   
 [Swift 기본 문법 중 생소한 것들](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/Swift-기본-문법-중-생소한-것들)   
