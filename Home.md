@@ -3,4 +3,4 @@
 기준 2 : [스위프트 언어 가이드(영어)](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html)
 ### [22.07.25]   
 [Swift 기본 문법 중 생소한 것들](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/Swift-기본-문법-중-생소한-것들)   
-[iOS 앱이 동작하는 방법]()
+[iOS 앱이 동작하는 방법](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/iOS-앱이-동작하는-방법)
