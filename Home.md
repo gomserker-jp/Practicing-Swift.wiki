@@ -6,4 +6,5 @@
 
 ### [22.07.28] 
 [iOS 앱이 동작하는 방법](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/iOS-앱이-동작하는-방법)   
-[iOS에서 뷰의 역할과 이를 그리는 방법](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/iOS에서의-뷰의-역할과-이를-그리는-방법)
+[iOS에서 뷰의 역할과 이를 그리는 방법](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/iOS에서의-뷰의-역할과-이를-그리는-방법)   
+[오토레이아웃 이해하기](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/오토레이아웃-이해하기)
