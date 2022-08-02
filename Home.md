@@ -10,7 +10,7 @@
 [오토레이아웃 이해하기](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/오토레이아웃-이해하기)   
 
 ### [22.08.01]
-[리스트 및 그리드 뷰]()
+[리스트 및 그리드 뷰](https://github.com/ByeongGwan-Seo/Practicing-Swift/wiki/리스트와-그리드)
 
 ### [22.08.02]
 [iOS Tab Bar]()
